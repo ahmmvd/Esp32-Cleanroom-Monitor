@@ -3,7 +3,7 @@ ESP32‑based clean‑room temperature and humidity monitor with OLED display, a
 
 ## Wiring overview
 
-![ESP32 clean room monitor wiring](wiring.png)
+![ESP32 clean room monitor wiring](Wiring.png)
 
 ## Highlights
 
